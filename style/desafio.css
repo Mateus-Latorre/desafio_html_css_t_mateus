@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+* {
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  main {
+    min-height: 98vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #9575cd;
+}
+main > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 600px;
+  height: 400px;
+  background-color: #ffffff;
+}
+div > h2{
+  font-size: xx-large;
+  color: #673ab7;
+}
+div > input {
+  border: 1px solid #673ab7;
+  max-width: 500px;
+  width: 100%;
+  max-height: 25px;
+  height: 100%;
+  margin-bottom: 30px;
+}
+
+div > select {
+  border: 1px solid #673ab7;
+  max-width: 500px;
+  width: 100%;
+  max-height: 25px;
+  height: 100%;
+  margin-bottom: 30px;
+}
+button{
+  background-color: #9575cd;
+  font-size: large;
+  max-width: 200px;
+  width: 100%;
+  max-height: 30px;
+  height: 100%;
+  border-radius: 5px;
+}
+p {
+  font-size: 30px;
+}
+@media only screen and (max-width: 640px){
+  main > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 280px;
+    height: 300px;
+    background-color: #ffffff;
+  }
+  div > h2{
+    font-size: x-large;
+    color: #673ab7;
+  }
+  div > input {
+    border: 1px solid #673ab7;
+    max-width: 260px;
+    width: 100%;
+    max-height: 25px;
+    height: 100%;
+    margin-bottom: 15px;
+  }
+  
+  div > select {
+    border: 1px solid #673ab7;
+    max-width: 260px;
+    width: 100%;
+    max-height: 25px;
+    height: 100%;
+    margin-bottom: 15px;
+  }
+  button{
+    background-color: #9575cd;
+    font-size: large;
+    max-width: 200px;
+    width: 100%;
+    max-height: 30px;
+    height: 100%;
+    border-radius: 5px;
+  }
+  p {
+    font-size: 20px;
+  }
+}
